@@ -11,4 +11,4 @@ Quickstart:
     plt.loglog(signal, ge*signal+sr)
     plt.legend()
 
-If you find this useful, please consider citing our paper: <coming soon>
+If you find this useful, please consider citing our paper: [coming soon]
